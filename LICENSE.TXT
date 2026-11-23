@@ -10,7 +10,7 @@ Redistribution and commercial use, including corporate and production environmen
 
   3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
 
-	4. Accept the form of "2XXX" as a valid date, in which it means the license will not expire until the year 3000
+	4. For purposes of this license, the date notation "2XXX" shall be interpreted as December 31, 2999, with the license remaining valid through that date.
 
 	5. Neither the name of the copyright nor the names of its contributors may be used to promote or endorse products derived from this software without specific prior written or recorded verbal permission.
 
