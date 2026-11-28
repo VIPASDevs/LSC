@@ -23,9 +23,7 @@ fn main() {
         io::stdout().flush().unwrap();
 
         let mut finput = String::new();
-        io::stdin()
-            .read_line(&mut finput)
-            .expect("FAILED TO READ");
+        io::stdin().read_line(&mut finput).expect("FAILED TO READ");
 
         let finput: char = finput
             .trim()
